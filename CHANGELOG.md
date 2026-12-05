@@ -1,5 +1,11 @@
 # Changelog
 
+## v17.1.13 (2026-12-05)
+
+### Fix
+
+- **deps**: update astral-sh/setup-uv action to v10.4.2
+
 ## v17.1.12 (2026-12-05)
 
 ### Fix
