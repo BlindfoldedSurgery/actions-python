@@ -4,7 +4,7 @@ requires-python = "==3.15.*"
 
 [[package]]
 name = "actions-python"
-version = "17.1.12"
+version = "17.1.13"
 source = { virtual = "." }
 dependencies = [
     { name = "commitizen" },
