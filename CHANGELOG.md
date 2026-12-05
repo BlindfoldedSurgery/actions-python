@@ -1,5 +1,11 @@
 # Changelog
 
+## v17.1.12 (2026-12-05)
+
+### Fix
+
+- **deps**: update dependency uv to v0.13.13
+
 ## v17.1.11 (2026-11-26)
 
 ### Fix
