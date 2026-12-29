@@ -1,5 +1,11 @@
 # Changelog
 
+## v17.2.1 (2026-12-29)
+
+### Fix
+
+- **deps**: update codecov/codecov-action action to v7.2.0
+
 ## v17.2.0 (2026-12-18)
 
 ### Feat
